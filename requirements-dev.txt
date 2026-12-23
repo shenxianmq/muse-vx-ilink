@@ -1,0 +1,2 @@
+# Offline test dependencies (production bridge only needs bridge/requirements.txt)
+pytest>=8.0
